@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Boxwind, hot air balloon flights in Albuquerque</title>
+<meta name="description" content="Dawn balloon flights over Albuquerque. Hold the burner, stand the balloon up and see the wind at five heights for the next flying morning.">
+<meta name="theme-color" content="#06203c">
+<meta property="og:title" content="Boxwind: up is how you steer">
+<meta property="og:description" content="Hold the burner, climb to the wind you need and land on the cross. A concept site for balloon flights over Albuquerque.">
+<meta property="og:image" content="https://servicecentrnational003-afk.github.io/boxwind-concept/promo/cover.jpg">
+<meta property="og:url" content="https://servicecentrnational003-afk.github.io/boxwind-concept/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="img/icon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/anybody.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<main class="stage" id="stage">
+  <canvas id="view" aria-hidden="true"></canvas>
+  <h1 class="sr">Up is how you steer</h1>
+
+  <header class="top">
+    <a class="mark" href="./" aria-label="Boxwind, start again"><svg viewBox="0 0 40 24" aria-hidden="true"><path d="M2 17.5h27M24 12.5l5 5-5 5M38 6.500H11M16 1.500l-5 5 5 5"/></svg>Boxwind</a>
+    <p class="place">Hot air balloon flights<br>Albuquerque, New Mexico</p>
+    <a class="go-book" href="book.html">Book<span> a morning</span></a>
+    <button class="sound" id="sound" type="button" aria-pressed="true">Sound on</button>
+  </header>
+
+  <section class="winds" id="winds" aria-labelledby="winds-t">
+    <h2 id="winds-t">Wind on <span id="when">the next flying morning</span></h2>
+    <ol id="bands"></ol>
+    <p id="verdict" role="status"></p>
+  </section>
+  <svg class="lines" id="lines" aria-hidden="true"></svg>
+
+  <section class="fly" id="fly" aria-label="Flight over the valley" hidden>
+    <svg class="rays" id="rays" aria-hidden="true"></svg>
+    <div class="picks" id="picks" role="group" aria-label="Choose a height"></div>
+    <p class="aim" id="aim"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1l7 16-7-4-7 4z"/></svg><span></span></p>
+    <div class="panel"><img src="img/panel.webp" alt="" width="1200" height="404"><svg id="dials" viewBox="0 0 1200 404" role="img" aria-label="Height, climb and drift"></svg></div>
+    <button class="chart" id="chart" type="button" aria-expanded="false" aria-label="Open the paper chart"><span>Boxwind</span><svg viewBox="0 0 40 24" aria-hidden="true"><path d="M2 17.5h27M24 12.5l5 5-5 5M38 6.500H11M16 1.500l-5 5 5 5"/></svg><small>Chart of the valley</small></button>
+  </section>
+
+  <div class="low">
+    <button class="burn" id="burn" type="button"><span class="flame" aria-hidden="true"></span><span id="burn-t">Hold to inflate</span></button>
+    <button class="down" id="down" type="button">Come down</button>
+    <a class="next" href="book.html">Book a morning</a>
+    <p class="say" aria-live="polite">There is no steering wheel. Every height has its own wind, so we climb or sink until we find one going our way.</p>
+    <p class="fine">Concept site. Boxwind is not a real company.</p>
+  </div>
+</main>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>

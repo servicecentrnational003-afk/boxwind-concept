@@ -1,0 +1,6 @@
+src/
+docs/
+__pycache__/
+tools/*.cjs
+tools/serve.py
+tools/valley.py

@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Pick a morning, Boxwind balloon flights</title>
+<meta name="description" content="Ten balloons, ten mornings. Each one leans the way the real wind forecast says. Light one, fill the basket and hold the burner.">
+<meta name="theme-color" content="#0b2a4d">
+<meta property="og:title" content="Boxwind: pick a morning">
+<meta property="og:description" content="Ten balloons lean in the real forecast for the next ten mornings. A concept site.">
+<meta property="og:image" content="https://servicecentrnational003-afk.github.io/boxwind-concept/promo/cover.jpg">
+<meta property="og:url" content="https://servicecentrnational003-afk.github.io/boxwind-concept/book.html">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="img/icon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/anybody.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/book.css">
+</head>
+<body>
+<main class="stage book" id="stage" data-step="field">
+  <canvas id="view" aria-hidden="true"></canvas>
+  <h1 class="sr">Pick a morning</h1>
+  <header class="top">
+    <a class="mark" href="./" aria-label="Boxwind, back to the first page"><svg viewBox="0 0 40 24" aria-hidden="true"><path d="M2 17.5h27M24 12.5l5 5-5 5M38 6.500H11M16 1.500l-5 5 5 5"/></svg>Boxwind</a>
+    <p class="place">Hot air balloon flights<br>Albuquerque, New Mexico</p>
+    <button class="sound" id="sound" type="button" aria-pressed="true">Sound on</button>
+  </header>
+
+  <div class="days" id="days" role="radiogroup" aria-label="The next mornings"></div>
+
+  <section class="load" id="load" aria-label="Fill the basket" inert>
+    <div class="basket" id="basket"><div class="shade"></div><div class="deck" id="deck"><img src="img/basket.webp" alt="" width="1200" height="757" draggable="false"></div></div>
+    <div class="party" id="party" role="group" aria-label="Passengers"></div>
+  </section>
+
+  <form class="slip" id="slip" aria-label="Flight slip" autocomplete="off" inert>
+    <p class="head"><svg viewBox="0 0 40 24" aria-hidden="true"><path d="M2 17.5h27M24 12.5l5 5-5 5M38 6.500H11M16 1.500l-5 5 5 5"/></svg>Flight slip</p>
+    <dl>
+      <div><dt>Morning</dt><dd id="s-day"></dd></div>
+      <div><dt>Lift-off</dt><dd id="s-time"></dd></div>
+      <div><dt>Wind</dt><dd id="s-wind"></dd></div>
+      <div><dt>Wear for</dt><dd id="s-temp"></dd></div>
+      <div><dt>On board</dt><dd id="s-crew"></dd></div>
+      <div class="sum"><dt>Price</dt><dd id="s-sum"></dd></div>
+    </dl>
+    <label class="name"><span>Name</span><input id="name" name="party" type="text" maxlength="40" placeholder="Write it here" spellcheck="false"></label>
+    <p class="note">Concept slip. The price is invented, and nothing is sent, booked or paid.</p>
+    <span class="stamp" id="stamp" aria-hidden="true"></span>
+  </form>
+
+  <div class="low">
+    <button class="burn" id="burn" type="button"><span class="flame" aria-hidden="true"></span><span id="burn-t">Take this morning</span></button>
+    <button class="down" id="back" type="button" hidden>Other mornings</button>
+    <p class="say" id="say" aria-live="polite">Reading the forecast for the next ten mornings.</p>
+    <p class="fine">Concept site. Boxwind is not a real company.</p>
+  </div>
+</main>
+<script type="module" src="js/book.js"></script>
+</body>
+</html>
